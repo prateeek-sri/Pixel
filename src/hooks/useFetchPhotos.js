@@ -1,9 +1,5 @@
 import { useState, useEffect } from 'react';
 
-/**
- * Custom hook to fetch photos from Picsum API
- * Returns photos array, loading state, and error message
- */
 export const useFetchPhotos = () => {
   const [photos, setPhotos] = useState([]);
   const [loading, setLoading] = useState(true);

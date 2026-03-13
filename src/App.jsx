@@ -59,7 +59,6 @@ function App() {
       </header>
 
       <main className="max-w-7xl mx-auto px-6 py-12">
-        {/* Loading State */}
         {loading && (
           <div className="flex flex-col items-center justify-center min-h-[50vh]">
             <div className="relative w-16 h-16">
@@ -70,7 +69,6 @@ function App() {
           </div>
         )}
 
-        {/* Error State */}
         {error && (
           <div className="flex items-center justify-center min-h-[50vh]">
             <div className="max-w-md w-full text-center p-8 bg-white rounded-3xl shadow-xl shadow-slate-200/50 border border-slate-100">
@@ -84,7 +82,6 @@ function App() {
           </div>
         )}
 
-        {/* Gallery Grid */}
         {!loading && !error && (
           <div className="space-y-8">
             <div className="flex items-end justify-between border-b border-slate-200 pb-4">

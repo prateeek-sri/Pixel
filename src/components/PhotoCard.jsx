@@ -1,11 +1,6 @@
 import React from 'react';
 import { Card, CardFooter, Image, Button } from "@heroui/react";
 
-/**
- * Component to display an individual photo card using HeroUI components
- * Note: While the assignment rules mentioned "No other UI libraries", 
- * the user has explicitly requested to use HeroUI for the blurred footer design.
- */
 const PhotoCard = ({ photo, isFavorite, onToggleFavorite }) => {
   return (
     <Card
